@@ -5,6 +5,8 @@ import geminiImg from "../assets/Certificates/gemini.png";
 import NVIDIADLImg from "../assets/Certificates/NVIDIADL.png";
 import NVIDIABERTImg from "../assets/Certificates/NVIDIABERT.png";
 import AWSImg from "../assets/Certificates/AWS.jpg";
+import VertexAIImg from "../assets/Certificates/VertexAI.png";
+import RAGImg from "../assets/Certificates/RAG.png";
 
 const PortfolioShowcase = () => {
     const [activeTab, setActiveTab] = useState("projects");
@@ -15,17 +17,35 @@ const PortfolioShowcase = () => {
             title: "E-Surat ISTTS",
             category: "Administration System",
             image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=1000",
-            desc: "A web-based document management system streamlining campus administration by integrating digital document workflows, enhancing efficiency and supporting the broader framework of internet application development.",
-            tech: ["Laravel", "MySQL"],
+            desc: "A web-based document management system streamlining campus administration by integrating digital document workflows. Features Role-Based Access Control (RBAC), user and permission management, and document management system.",
+            tech: ["Laravel", "PHP", "MySQL"],
             github: "https://github.com/AlexanderErick24/E-surat-ISTTS/tree/main/E-Surat-ISTTS",
+            demo: "#"
+        },
+        {
+            title: "StandCuan",
+            category: "Bazaar & Event Management",
+            image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=1000",
+            desc: "A web-based bazaar and event management platform with multi-role system (Admin, Organizer, Tenant). Features event creation wizards, tenant check-ins, real-time polling chat, and Midtrans payment gateway integration.",
+            tech: ["Laravel", "PHP", "Tailwind", "MySQL"],
+            github: "https://github.com/AlexanderErick24/StandCuan",
+            demo: "#"
+        },
+        {
+            title: "Teman Keluarga",
+            category: "Mobile Application",
+            image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=1000",
+            desc: "A mobile application designed to assist elderly users with routine management and family connectivity. Handled end-to-end frontend and backend system integration for optimal user experience.",
+            tech: ["Flutter", "Kotlin"],
+            github: "https://github.com/MasterJonathan/temankeluarga",
             demo: "#"
         },
         {
             title: "Wei Hong Restaurant",
             category: "Restaurant Website",
             image: "https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&q=80&w=1000",
-            desc: "A restaurant web application for managing food menus, and automated PDF report generation for cashier transactions. The system streamlined the restaurant’s workflow by integrating ordering and financial reporting into a cohesive, efficient digital platform.",
-            tech: ["Laravel", "MySQL"],
+            desc: "A restaurant web application for managing food menus with automated PDF report generation for cashier transactions. Features UI/UX design, CRUD operations, and optimized operational workflow from ordering to financial reporting.",
+            tech: ["Laravel", "PHP", "Blade", "MySQL"],
             github: "https://github.com/nyamnyom/proyek-aplin",
             demo: "#"
         },
@@ -33,8 +53,8 @@ const PortfolioShowcase = () => {
             title: "Point of Sales Application",
             category: "Store Desktop Application",
             image: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&q=80&w=1000",
-            desc: "A cross-platform desktop application using Node.js and Electron, featuring a custom-designed UI and real-time POS system logic for seamless transaction processing.",
-            tech: ["Electron JS", "React", "Tailwind"],
+            desc: "A cross-platform desktop application featuring custom-designed UI and real-time POS system logic for seamless transaction processing. Includes MySQL database for storing inventory and transaction data.",
+            tech: ["Node.js", "Electron", "React", "MySQL"],
             github: "https://github.com/nyamnyom/proyek-acs",
             demo: "#"
         },
@@ -42,39 +62,62 @@ const PortfolioShowcase = () => {
             title: "Filmkan",
             category: "Movie Desktop Application",
             image: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=1000",
-            desc: "A cross-platform desktop application using Node.js and Electron, featuring a custom-designed UI and real-time POS system logic for seamless transaction processing.",
-            tech: ["ReactJS, Electron"],
+            desc: "A desktop application implementing a User Role module and transaction logic system to manage movie rentals and subscriptions. Ensured seamless integration between the frontend and state management.",
+            tech: ["ReactJS", "Electron"],
             github: "https://github.com/orangkeren111/projectPVsusah",
+            demo: "#"
+        },
+        {
+            title: "Tetris Game",
+            category: "Game Application",
+            image: "https://images.unsplash.com/photo-1640955014216-75201056c829?auto=format&fit=crop&q=80&w=1000",
+            desc: "A Tetris game engine in Java using Swing/AWT for the graphical interface, applying OOP principles (inheritance, polymorphism, encapsulation) to efficiently manage block logic and scoring system.",
+            tech: ["Java", "Swing/AWT"],
+            github: "#",
             demo: "#"
         }
     ];
 
     const certificates = [
         {
+            title: "Google Prompt Design in Vertex AI",
+            issuer: "Google Cloud",
+            date: "April 2026",
+            image: VertexAIImg,
+            link: "https://www.credly.com/badges/813b55e5-2dee-4d51-8521-9a8bb4701c52/linked_in_profile"
+        },
+        {
+            title: "NVIDIA Building RAG Agents with LLMs",
+            issuer: "NVIDIA",
+            date: "March 2026",
+            image: RAGImg,
+            link: "#"
+        },
+        {
             title: "Gemini Certified University Student",
             issuer: "Google",
-            date: "2026-2029",
+            date: "January 2026",
             image: geminiImg,
             link: "https://edu.google.accredible.com/c932427b-db5a-47dc-9d26-9ba1742f1ca9#acc.LlkMRScm"
         },
         {
             title: "AWS Academy Graduate - Cloud Foundations",
-            issuer: "Amazon Web Services Training and Certification",
-            date: "2025-11-6",
+            issuer: "Amazon Web Services",
+            date: "2025",
             image: AWSImg,
             link: "https://www.credly.com/badges/2375f6d6-1f34-46e9-8656-0458848e4d6a/linked_in_profile"
         },
         {
-            title: "Building Transformer-Based Natural Language Processing Applications",
+            title: "Building Transformer-Based NLP Applications",
             issuer: "NVIDIA",
-            date: "2025-11-9",
+            date: "November 2025",
             image: NVIDIABERTImg,
             link: "https://learn.nvidia.com/certificates?id=SsC3IN7QQOCXxgxJzxZsmw"
         },
         {
-            title: "Building Transformer-Based Natural Language Processing Applications",
+            title: "Fundamentals of Deep Learning",
             issuer: "NVIDIA",
-            date: "2025-07-15",
+            date: "September 2025",
             image: NVIDIADLImg,
             link: "https://learn.nvidia.com/certificates?id=vU3gizKyTSCbP_Ci7cBQWg"
         }
@@ -86,16 +129,18 @@ const PortfolioShowcase = () => {
         { name: "JavaScript", icon: "https://cdn.simpleicons.org/javascript/F7DF1E" },
         { name: "Bootstrap", icon: "https://cdn.simpleicons.org/bootstrap/7952B3" },
         { name: "Tailwind", icon: "https://cdn.simpleicons.org/tailwindcss/06B6D4" },
-        { name: "Material UI", icon: "https://cdn.simpleicons.org/mui/007FFF" },
         { name: "PHP", icon: "https://cdn.simpleicons.org/php/777BB4" },
         { name: "Laravel", icon: "https://cdn.simpleicons.org/laravel/FF2D20" },
-        { name: "Blade", icon: "https://cdn.simpleicons.org/laravel/FF2D20" },
         { name: "Node.js", icon: "https://cdn.simpleicons.org/nodedotjs/339933" },
         { name: "React.js", icon: "https://cdn.simpleicons.org/react/61DAFB" },
         { name: "Electron JS", icon: "https://cdn.simpleicons.org/electron/47848F" },
-        { name: "Java", icon: "https://cdn.simpleicons.org/openjdk/FFFFFF" }, // Using OpenJDK or Java icon if available. 'java' might be Oracle's red/blue. Let's try 'java'. If not, simpleicons has 'openjdk'. 'java' usually works on CDN.
+        { name: "Flutter", icon: "https://cdn.simpleicons.org/flutter/02569B" },
+        { name: "Kotlin", icon: "https://cdn.simpleicons.org/kotlin/7F52FF" },
+        { name: "Java", icon: "https://cdn.simpleicons.org/openjdk/FFFFFF" },
+        { name: "Python", icon: "https://cdn.simpleicons.org/python/3776AB" },
         { name: "MySQL", icon: "https://cdn.simpleicons.org/mysql/4479A1" },
-        { name: "Python", icon: "https://cdn.simpleicons.org/python/3776AB" }
+        { name: "Power BI", icon: "https://cdn.simpleicons.org/powerbi/F2C811" },
+        { name: "AWS", icon: "https://cdn.simpleicons.org/amazonwebservices/FF9900" }
     ];
 
     // const tabVariants = {

@@ -86,21 +86,17 @@ const About = () => {
                         <div>
                             <h2 className="text-3xl md:text-4xl font-bold text-white mt-2">Who Am I?</h2>
                             <h3 className="text-xl md:text-2xl font-bold text-blue-400 mb-6">
-                                I'm Alexander Erick, a Business Information System Student & Data Enthusiast
+                                I'm Alexander Erick, an Information Systems Student & Full-Stack Developer
                             </h3>
                             <div className="space-y-6 text-gray-300 leading-relaxed text-lg">
                                 <p>
-                                    {/* With a background in Business Information Systems has given me a unique perspective on web development. I don't just write code; I design systems that solve real-world business problems, from database efficiency to streamlined user workflows */}
-                                    With a background in Business Information Systems, I focus on analyzing data to generate actionable insights for business decision-making. I am particularly interested in data cleaning, exploratory data analysis (EDA), and transforming raw datasets into structured, meaningful information.
+                                    With a background in Information Systems, I have hands-on experience in full-stack software development, database management, and enterprise application design. I am skilled in implementing AI-driven data pipelines and document processing solutions using Large Language Models (LLMs).
                                 </p>
                                 <p>
-                                    {/* Through coursework, Administrative Assistant - Rector's Secretariat, and student organization activities,
-                                    I have developed an understanding of how systems are designed, implemented,
-                                    and improved through iterative processes. */}
-                                    Through academic coursework, my role as Administrative Assistant at the Rector’s Secretariat, and various organizational responsibilities, I have worked with structured records, documentation systems, and data validation processes that strengthened my analytical thinking and attention to detail.
+                                    Through academic coursework, my internship as Data Analyst at PT Radio Fiskaria Jaya (Suara Surabaya), and my role as Administrative Assistant at the Rector's Secretariat, I have built practical expertise in system development, database architecture, and digital workflow automation.
                                 </p>
                                 <p>
-                                    I am currently seeking a Data Analyst internship opportunity where I can apply statistical reasoning, data visualization skills, and business analysis capabilities in a professional environment.
+                                    I am eager to contribute to digital transformation initiatives, particularly in enterprise software development and IT governance, leveraging my cross-platform development skills across web, mobile, and desktop platforms.
                                 </p>
                             </div>
                         </div>
@@ -110,22 +106,22 @@ const About = () => {
                             <StatBadge
                                 icon={<Code2 size={24} />}
                                 label="Total Projects"
-                                value="5"
-                                desc="EDA, dashboards, and analytics case studies"
+                                value="7"
+                                desc="Web, mobile, desktop & AI applications"
                                 delay={0.2}
                             />
                             <StatBadge
                                 icon={<Award size={24} />}
                                 label="Certificates"
-                                value="4"
-                                desc="Professional skills validated"
+                                value="6"
+                                desc="Google, NVIDIA, AWS credentials"
                                 delay={0.4}
                             />
                             <StatBadge
                                 icon={<GraduationCap size={24} />}
-                                label="Academic Experience"
-                                value="3"
-                                desc="Continuous learning journey"
+                                label="GPA"
+                                value="3.85"
+                                desc="Information Systems - ISTTS"
                                 delay={0.6}
                             />
                         </div>
@@ -138,46 +134,46 @@ const About = () => {
                         </h3>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                             <TimelineItem
-                                year="Aug 2023 - Present"
-                                title="Administrative Assistant - Rector's Secretariat"
-                                place="ISTTS (Surabaya)"
-                                desc="Managed institutional records, prepared official documents, and maintained structured datasets for partnerships and scholarship programs. Contributed to organizing and validating data for internal reporting and information systems."
+                                year="Feb 2026 - Jun 2026"
+                                title="Data Analyst Intern"
+                                place="PT Radio Fiskaria Jaya (Suara Surabaya)"
+                                desc="Developed an automated report classification system using LLMs to categorize raw listener documents into structured spreadsheets. Implemented robust data extraction and deduplication logic, and spearheaded system digitization initiatives."
                                 delay={0.2}
                             />
                             <TimelineItem
-                                year="2023 - 2025"
-                                title="Chairperson Catholic Student Association (KMK) – ISTTS"
-                                place="Campus Activity Unit"
-                                desc="Led cross-functional teams and coordinated multiple programs with strict timelines. Oversaw internal systems, documentation, and digital communication processes."
+                                year="Aug 2023 - Present"
+                                title="Administrative Assistant - Rector's Secretariat"
+                                place="ISTTS (Surabaya)"
+                                desc="Managed official institutional documents and records, including partnership agreements and scholarship data through the university's web-based information systems. Contributed to structuring datasets for the ISTTS informational chatbot."
                                 delay={0.4}
-                            />
-                            <TimelineItem
-                                year="2024 - 2025"
-                                title="Public Relations Coordinator "
-                                place="IEEE Student Branch ISTTS"
-                                desc="Coordinated event documentation, managed participant databases, and supported communication analytics for outreach programs and workshops."
-                                delay={0.6}
-                            />
-                            <TimelineItem
-                                year="2024-2025"
-                                title="Member – University & Community Partnership Department"
-                                place="Student Executive Board (BEM) ISTTS"
-                                desc="Handled partnership documentation, tracked collaboration records, and supported data organization for external institutional engagement initiatives."
-                                delay={0.8}
-                            />
-                            <TimelineItem
-                                year="2025"
-                                title="Secretary & Treasurer Google IOX Surabaya"
-                                place="Community"
-                                desc="Managed financial records, budget tracking, and structured documentation for event operations, ensuring accuracy and transparency in reporting."
-                                delay={0.8}
                             />
                             <TimelineItem
                                 year="2025-2026"
                                 title="Coordinator of Internal Development & Events"
                                 place="HIMA SIB ISTTS"
                                 desc="Oversaw internal development programs, tracked participation metrics, and evaluated event outcomes using structured documentation and reporting methods."
+                                delay={0.6}
+                            />
+                            <TimelineItem
+                                year="2024 - 2025"
+                                title="Head of Public Relations"
+                                place="IEEE Student Branch ISTTS"
+                                desc="Coordinated event documentation, managed participant databases, and supported communication for outreach programs and workshops."
                                 delay={0.8}
+                            />
+                            <TimelineItem
+                                year="2023 - 2025"
+                                title="Chairperson Catholic Student Association (KMK) – ISTTS"
+                                place="Campus Activity Unit"
+                                desc="Led cross-functional teams and coordinated multiple programs with strict timelines. Oversaw internal systems, documentation, and digital communication processes."
+                                delay={1.0}
+                            />
+                            <TimelineItem
+                                year="2025"
+                                title="Secretary & Treasurer Google IOX Surabaya"
+                                place="Community"
+                                desc="Managed financial records, budget tracking, and structured documentation for event operations, ensuring accuracy and transparency in reporting."
+                                delay={1.2}
                             />
                         </div>
                     </div>

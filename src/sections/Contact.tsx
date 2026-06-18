@@ -47,8 +47,8 @@ const Contact: React.FC = () => {
                         <div>
                             <h2 className="text-3xl md:text-4xl font-bold text-white mt-2">Contact Me</h2>
                             <p className="text-gray-400 text-lg my-6">
-                                I'm currently available for freelance work and internship opportunities.
-                                If you have a project that needs some creative touch, let's talk.
+                                I'm currently available for IT internship and software development opportunities.
+                                If you have a project that needs technical expertise, let's connect.
                             </p>
 
                             <h3 className="text-2xl font-bold text-white">Let's talk about everything!</h3>

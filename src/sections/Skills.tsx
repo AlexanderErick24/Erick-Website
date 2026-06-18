@@ -3,9 +3,10 @@ import { motion } from "framer-motion";
 
 const Skills: React.FC = () => {
     const skills = {
-        Frontend: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Redux", "HTML5/CSS3"],
-        Backend: ["Node.js", "Express", "PostgreSQL", "MongoDB", "REST APIs"],
-        Tools: ["Git", "VS Code", "Docker", "Figma", "Postman", "Vercel"]
+        "Software Development": ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind", "PHP", "Laravel", "NodeJS", "ReactJS", "Electron"],
+        "Mobile Development": ["Flutter", "Kotlin"],
+        "Data Analytics & AI": ["Python", "Power BI", "LLM Integration", "Data Extraction"],
+        "Database & Cloud": ["MySQL", "Relational DB Design", "RBAC", "AWS Cloud"]
     };
 
     return (

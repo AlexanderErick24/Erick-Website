@@ -64,7 +64,7 @@ const ProfileCard: React.FC = () => {
                 {/* Top Text Content */}
                 <div className="text-center z-10" style={{ transform: "translateZ(30px)" }}>
                     <h2 className="text-3xl font-bold text-white tracking-wide drop-shadow-lg">Alexander Erick</h2>
-                    <p className="text-gray-400 text-sm font-medium tracking-wider uppercase mt-1">Web Developer</p>
+                    <p className="text-gray-400 text-sm font-medium tracking-wider uppercase mt-1">IT & Software Developer</p>
                 </div>
 
                 {/* Main Photo */}

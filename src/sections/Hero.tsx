@@ -37,9 +37,7 @@ const Hero = () => {
                         {/* Text Content - Wider Space */}
                         <div className="flex-[1.5] lg:flex-[2] text-center lg:text-left z-10 w-full">
                             <h1 className="text-blue-400 font-bold tracking-wide mb-4 uppercase">
-                                {/* Business Information System Student */}
-                                Business Information System Student | Aspiring Data Analyst
-                                {/* Hi, I’m Alexander Erick */}
+                                Information Systems Student | Aspiring IT Professional
                             </h1>
                             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight h-[160px] md:h-[180px] lg:h-auto">
                                 <Typewriter
@@ -50,9 +48,9 @@ const Hero = () => {
                                         //     'Applying Concepts into <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Practice</span>',
                                         // ],
                                         strings: [
-                                            'Turning by <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Data</span> into Insights',
-                                            'Analyzing Patterns & <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Trends</span>',
-                                            'Building <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Data-Driven</span> Solutions',
+                                            'Building <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Full-Stack</span> Applications',
+                                            'Driving <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Digital</span> Transformation',
+                                            'Crafting <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Enterprise</span> Solutions',
                                         ],
                                         autoStart: true,
                                         loop: true,
@@ -62,10 +60,7 @@ const Hero = () => {
                                 />
                             </h1>
                             <p className="text-gray-400 text-lg md:text-xl mb-8 max-w-3xl mx-auto lg:mx-0 leading-relaxed">
-                                {/* 6th-semester Business Information System student at Institut Sains dan Teknologi Terpadu Surabaya (ISTTS)
-                                with a strong interest in web development. I enjoy building responsive and user-friendly web
-                                applications while continuously learning modern technologies. */}
-                                Focused on data analysis, data visualization, and extracting actionable insights from complex datasets. Experienced in data cleaning, exploratory data analysis (EDA), and building dashboards to support data-driven decision making.
+                                Information Systems student with hands-on experience in full-stack software development, database management, and enterprise application design. Skilled in building web, mobile, and desktop solutions with AI-driven data pipelines.
                             </p>
 
                             <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
@@ -91,11 +86,10 @@ const Hero = () => {
                         {/* Profile Card - Smaller Space */}
                         <div className="flex-1 flex justify-center lg:justify-end w-full max-w-lg mx-auto relative lg:h-[600px] items-center">
                             {/* Floating Badges */}
-                            <FloatingBadge text="Python 🐍" className="top-[15%] -left-12 lg:left-0" delay={0} />
-                            <FloatingBadge text="SQL 🗄️" className="top-[25%] -right-12 lg:-right-20" delay={1.5} />
-                            {/* <FloatingBadge text="Tailwind 🎨" className="bottom-[30%] -left-6" delay={0.8} /> */}
-                            <FloatingBadge text="Excel 📈" className="bottom-[20%] -right-8 lg:-right-16" delay={2.2} />
-                            <FloatingBadge text="Power BI 📊" className="bottom-[20%] -left-8 lg:left-4" delay={0.8} />
+                            <FloatingBadge text="Laravel 🚀" className="top-[15%] -left-12 lg:left-0" delay={0} />
+                            <FloatingBadge text="React ⚛️" className="top-[25%] -right-12 lg:-right-20" delay={1.5} />
+                            <FloatingBadge text="MySQL 🗄️" className="bottom-[20%] -right-8 lg:-right-16" delay={2.2} />
+                            <FloatingBadge text="Flutter 📱" className="bottom-[20%] -left-8 lg:left-4" delay={0.8} />
 
                             <div className="relative z-10">
                                 <ProfileCard />
