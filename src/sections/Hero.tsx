@@ -65,7 +65,7 @@ const Hero = () => {
 
                             <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                                 <a
-                                    href="#projects"
+                                    href="#portfolio"
                                     className="group px-8 py-3 bg-blue-600 text-white rounded-full font-medium flex items-center justify-center gap-2 hover:bg-blue-700 transition-all border border-blue-500 shadow-lg shadow-blue-500/25"
                                 >
                                     View Project
@@ -75,10 +75,11 @@ const Hero = () => {
                                     />
                                 </a>
                                 <a
-                                    href="#contact"
+                                    href="/CV.pdf"
+                                    download="CV_Alexander_Erick.pdf"
                                     className="px-8 py-3 bg-gray-800 text-white rounded-full font-medium flex items-center justify-center gap-2 hover:bg-gray-700 transition-all border border-gray-700 hover:border-gray-600"
                                 >
-                                    Donwload CV
+                                    Download CV
                                 </a>
                             </div>
                         </div>
